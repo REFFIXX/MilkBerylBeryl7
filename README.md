@@ -18,7 +18,7 @@
 
 Hotel Wi-Fi is a bad host. The **GL.iNet Beryl 7 (`GL-MT3600BE`)** is a very good guest: small, fast, and powered by USB-C. **MilkBeryl7** is open-source firmware for it: stock **OpenWrt**, open Wi-Fi drivers, and the smooth UI of the Flints.
 
-**MilkBeryl7 0.9.0** is the first **beta**. It is for people who like to try things first, and who know the way back (it is below). What is in it: the [release notes](docs/RELEASE-0.9.0.md).
+**MilkBeryl7 0.9.1** is a **beta**. It is for people who like to try things first, and who know the way back (it is below). What is in it: the [release notes](docs/RELEASE-0.9.1.md).
 
 It follows **[MilkFlint4](https://github.com/REFFIXX/MilkFlint4)**, just like **[MilkFlint2](https://github.com/REFFIXX/MilkFlint2)** does: new features and fixes are made there first, and then they trickle down to here.
 
