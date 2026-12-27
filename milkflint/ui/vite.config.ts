@@ -77,14 +77,13 @@ function stableEntry(): Plugin {
  * in the build, and lib/product.ts keeps it out of the menu. MilkUI runs on every
  * router, so its build (milkflint/milkui/build.py) has all pages.
  */
-const router = JSON.parse(readFileSync(new URL('../router.json', import.meta.url), 'utf8')) as {
-  wifi: string[];
-  screen: boolean;
-};
-const lacks =
-  process.env['EVERY_ROUTER'] === '1'
-    ? []
-    : [...(router.wifi.length === 0 ? ['wifi'] : []), ...(router.screen ? [] : ['display'])];
+function missing(): string[] {
+  if (process.env['EVERY_ROUTER'] === '1') return [];
+  const file = readFileSync(new URL('../router.json', import.meta.url), 'utf8');
+  const router = JSON.parse(file) as { wifi: string[]; screen: boolean };
+  return [...(router.wifi.length === 0 ? ['wifi'] : []), ...(router.screen ? [] : ['display'])];
+}
+const lacks = missing();
 
 /** Leaves those pages out, and lists the ones that are in, for scripts/check-router.py. */
 function pagesOfThisRouter(): Plugin {
