@@ -1,0 +1,15 @@
+{
+  "devices": ["glinet_gl-mt3600be"],
+  "ports": ["eth0", "eth1"],
+  "wan": "eth0",
+  "wifi": ["2g", "5g"],
+  "mlo": true,
+  "screen": false,
+  "fan_steps": false,
+  "hardware": [
+    "kmod-hwmon-pwmfan",
+    "kmod-mt7990-firmware",
+    "kmod-mt7996e",
+    "mt7987-2p5g-phy-firmware"
+  ]
+}

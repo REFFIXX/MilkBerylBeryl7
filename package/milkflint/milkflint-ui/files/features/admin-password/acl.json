@@ -1,0 +1,6 @@
+{
+	"milkflint-admin-password": {
+		"description": "MilkBeryl7 web interface: Admin Password",
+		"read": { "ubus": { "milkflint.adminpassword": [ "status" ] } }
+	}
+}

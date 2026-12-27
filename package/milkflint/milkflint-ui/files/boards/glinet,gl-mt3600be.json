@@ -1,0 +1,7 @@
+{
+	"name": "GL.iNet Beryl 7 (GL-MT3600BE)",
+	"ports": [
+		{ "device": "eth0", "case": 1, "label": "WAN", "max": 2500, "chip": "Own 2.5G PHY" },
+		{ "device": "eth1", "case": 2, "label": "LAN", "max": 2500, "chip": "Built-in 2.5G PHY" }
+	]
+}
