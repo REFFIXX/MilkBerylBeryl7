@@ -1,6 +1,6 @@
 {
  ".github/workflows/build-firmware.yml": 23,
- ".github/workflows/build-openwrt.yml": 30,
+ ".github/workflows/build-openwrt.yml": 26,
  ".github/workflows/check.yml": 14,
  ".github/workflows/sync-milkflint4.yml": 166,
  ".github/workflows/vm-test.yml": 17,
