@@ -115,3 +115,8 @@ function subscribe(listener: () => void): () => void {
 export function useDevice(): Device | undefined {
   return useSyncExternalStore(subscribe, () => device);
 }
+
+/** Whether to speak of Wi-Fi: not on a router without a radio. */
+export function useWifi(): boolean {
+  return fits({ wifi: true }, useDevice());
+}

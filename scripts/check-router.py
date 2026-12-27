@@ -112,7 +112,7 @@ def source(root: Path = ROOT) -> list[str]:
     out += page_problems(router, built_pages(root / "package/milkflint/milkflint-ui/htdocs"), needs)
     if not router["screen"]:
         out += [f"{p} is there, and this router has no screen" for p in (f"{UI}/lcd-setup", f"{FILES}/features/lcd-setup") if (root / p).exists()]
-    if not router["mlo"] and (root / UI / "wifi/mlo-card.tsx").exists():
+    if router["wifi"] and not router["mlo"] and (root / UI / "wifi/mlo-card.tsx").exists():
         out.append("the Multi-Link card is there, and this router has no Multi-Link")
     if not router["fan_steps"] and "FanCard" in (root / UI / "tuning/page.tsx").read_text():
         out.append("the fan card is there, and it does not know the temperatures of this router")
