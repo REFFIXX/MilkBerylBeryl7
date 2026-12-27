@@ -184,8 +184,9 @@ The stable release comes when it is smooth.
 
 <h2><img src="https://img.shields.io/badge/%E2%97%8F-a9dc76?style=flat-square" alt=""> Want to help?</h2>
 
-- ⭐ **Star the repo** to hear when the milk is served.
-- 💬 **[Open an issue](https://github.com/REFFIXX/MilkBerylBeryl7/issues)** if you have a Beryl 7 and want to test, or to tell us what you would miss the most.
+- ⭐ **Star the repo**, so that more people find it.
+- 💬 **[Open an issue](https://github.com/REFFIXX/MilkBerylBeryl7/issues)** and tell us what works on your router, and what does not.
+- 🧈 Have a Flint 2 or Flint 4? You can have the whole thing **today**: [MilkFlint2](https://github.com/REFFIXX/MilkFlint2) · [MilkFlint4](https://github.com/REFFIXX/MilkFlint4)
 
 <br>
 
