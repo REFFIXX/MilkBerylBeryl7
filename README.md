@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **MilkBeryl7 is now [LinkWRT](https://github.com/REFFIXX/LinkWRT).** The same firmware with a more professional name and look, and one home for all five routers. New versions come only there.
+>
+> **Your settings come along.** Get the `sysupgrade.bin` for your Beryl 7 from [LinkWRT 4.0.0](https://github.com/REFFIXX/LinkWRT/releases/tag/v4.0.0-gl-mt3600be), open **System → Upgrade**, choose the file, and leave Keep settings on. Everything here stays online.
+
 <p align="center">
   <img src="media/banner.svg" width="100%" alt="MilkBeryl7. The Beryl 7, unlocked. For the GL-MT3600BE: Wi-Fi 7 in your pocket. Now in beta.">
 </p>
