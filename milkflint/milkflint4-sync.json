@@ -1,5 +1,5 @@
 {
-  "commit": "v3.2.12",
+  "commit": "e7726758516a12be838c3d60c7f65b384ce88af1",
   "words": [
     ["REFFIXX/MilkFlint4", "REFFIXX/MilkBerylBeryl7"],
     ["MilkFlint4", "MilkBeryl7"],
@@ -38,6 +38,7 @@
     "scripts/projects.py",
     "milkflint/milkflint4-sync.json",
     "milkflint/own-changes.json",
+    ".claude/rules",
     "milkflint/router.json",
     "milkflint/logo.svg",
     "milkflint/milkui",
